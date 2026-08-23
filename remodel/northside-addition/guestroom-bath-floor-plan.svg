@@ -209,18 +209,18 @@
   <text x="290" y="850" fill="#166534" font-size="20" font-weight="bold" text-anchor="middle" style="font-family: sans-serif;">REDWOOD</text>
   <rect x="80" y="1170" width="394" height="420" fill="#eff6ff" stroke="#cbd5e1" />
   <rect x="474" y="1170" width="356" height="420" fill="#eff6ff" stroke="#cbd5e1" />
-  <rect x="575" y="1212" width="135" height="24" fill="#ffffff" stroke="#ca8a04" stroke-width="1.5" stroke-dasharray="4,2" />
-  <line x1="575" y1="1212" x2="710" y2="1236" stroke="#ca8a04" stroke-width="1" />
-  <line x1="710" y1="1212" x2="575" y2="1236" stroke="#ca8a04" stroke-width="1" />
-  <rect x="575" y="1266" width="135" height="24" fill="#ffffff" stroke="#ca8a04" stroke-width="1.5" stroke-dasharray="4,2" />
-  <line x1="575" y1="1266" x2="710" y2="1290" stroke="#ca8a04" stroke-width="1" />
-  <line x1="710" y1="1266" x2="575" y2="1290" stroke="#ca8a04" stroke-width="1" />
-  <rect x="575" y="1320" width="135" height="24" fill="#ffffff" stroke="#ca8a04" stroke-width="1.5" stroke-dasharray="4,2" />
-  <line x1="575" y1="1320" x2="710" y2="1344" stroke="#ca8a04" stroke-width="1" />
-  <line x1="710" y1="1320" x2="575" y2="1344" stroke="#ca8a04" stroke-width="1" />
-  <rect x="575" y="1374" width="135" height="24" fill="#ffffff" stroke="#ca8a04" stroke-width="1.5" stroke-dasharray="4,2" />
-  <line x1="575" y1="1374" x2="710" y2="1398" stroke="#ca8a04" stroke-width="1" />
-  <line x1="710" y1="1374" x2="575" y2="1398" stroke="#ca8a04" stroke-width="1" />
+  <rect x="584.375" y="1200" width="116.25" height="56.25" fill="#ffffff" stroke="#ca8a04" stroke-width="1.5" stroke-dasharray="4,2" />
+  <line x1="584.375" y1="1200" x2="700.625" y2="1256.25" stroke="#ca8a04" stroke-width="1" />
+  <line x1="700.625" y1="1200" x2="584.375" y2="1256.25" stroke="#ca8a04" stroke-width="1" />
+  <rect x="584.375" y="1260" width="116.25" height="56.25" fill="#ffffff" stroke="#ca8a04" stroke-width="1.5" stroke-dasharray="4,2" />
+  <line x1="584.375" y1="1260" x2="700.625" y2="1316.25" stroke="#ca8a04" stroke-width="1" />
+  <line x1="700.625" y1="1260" x2="584.375" y2="1316.25" stroke="#ca8a04" stroke-width="1" />
+  <rect x="584.375" y="1320" width="116.25" height="56.25" fill="#ffffff" stroke="#ca8a04" stroke-width="1.5" stroke-dasharray="4,2" />
+  <line x1="584.375" y1="1320" x2="700.625" y2="1376.25" stroke="#ca8a04" stroke-width="1" />
+  <line x1="700.625" y1="1320" x2="584.375" y2="1376.25" stroke="#ca8a04" stroke-width="1" />
+  <rect x="584.375" y="1380" width="116.25" height="56.25" fill="#ffffff" stroke="#ca8a04" stroke-width="1.5" stroke-dasharray="4,2" />
+  <line x1="584.375" y1="1380" x2="700.625" y2="1436.25" stroke="#ca8a04" stroke-width="1" />
+  <line x1="700.625" y1="1380" x2="584.375" y2="1436.25" stroke="#ca8a04" stroke-width="1" />
   <rect x="80" y="1590" width="300" height="390" fill="#fefce8" stroke="#cbd5e1" />
   <rect x="380" y="1590" width="60" height="270" fill="#fefce8" stroke="#cbd5e1" />
   <rect x="440" y="1590" width="150" height="270" fill="#fefce8" stroke="#cbd5e1" />
